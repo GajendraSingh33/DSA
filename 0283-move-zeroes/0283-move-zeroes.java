@@ -1,17 +1,17 @@
 class Solution {
     public void moveZeroes(int[] nums) {
-        int writePointer =0;
+        int j =0;
 
-        for(int readPointer=0; readPointer<nums.length; readPointer++){             //O(N) 
-            if(nums[readPointer] != 0){                         
-                nums[writePointer] = nums[readPointer];
-                writePointer++;
+        for(int i=0; i<nums.length; i++){             //O(N) 
+            if(nums[i] != 0){                         
+                nums[j] = nums[i];
+                j = j + 1;
             }
         }
 
-        while(writePointer < nums.length){
-            nums[writePointer]=0;
-            writePointer++;
+        while(j < nums.length){
+            nums[j] = 0;
+            j = j + 1;
         }
     }
 }
