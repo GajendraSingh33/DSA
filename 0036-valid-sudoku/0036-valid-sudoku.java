@@ -6,19 +6,22 @@ class Solution {
 
         for (int r = 0; r < 9; r++) {
             for (int c = 0; c < 9; c++) {
-                char ch = board[r][c];
-                if (ch == '.') continue;
+                if (board[r][c] == '.')
+                {
+                    continue;
+                }
 
-                int d = ch - '1'; 
+                int val = board[r][c] - '1';
+
                 int box = (r / 3) * 3 + (c / 3);
 
-                if (rows[r][d] || cols[c][d] || boxes[box][d]) {
+                if (rows[r][val] || cols[c][val] || boxes[box][val]) {
                     return false;
                 }
 
-                rows[r][d] = true;
-                cols[c][d] = true;
-                boxes[box][d] = true;
+                rows[r][val] = true;
+                cols[c][val] = true;
+                boxes[box][val] = true;
             }
         }
         return true;
