@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/GajendraSingh33/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/GajendraSingh33/DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/GajendraSingh33/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0036-valid-sudoku](https://github.com/GajendraSingh33/DSA/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/GajendraSingh33/DSA/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/GajendraSingh33/DSA/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/GajendraSingh33/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/GajendraSingh33/DSA/tree/master/0001-two-sum) |
+| [0036-valid-sudoku](https://github.com/GajendraSingh33/DSA/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/GajendraSingh33/DSA/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/GajendraSingh33/DSA/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/GajendraSingh33/DSA/tree/master/0202-happy-number) |
@@ -126,4 +128,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/GajendraSingh33/DSA/tree/master/0560-subarray-sum-equals-k) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/GajendraSingh33/DSA/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
