@@ -17,7 +17,7 @@ class Solution {
             if((num >= 10 && num <= 99) || (num >= 1000 && num <= 9999) ||(num ==100000)){
                 count ++;
             }
-        }
+        }                               // 1 <= nums.length <= 500  &   1 <= nums[i] <= 105
         return count;
     }
 }
